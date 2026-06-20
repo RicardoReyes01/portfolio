@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+}
+
+.navbar {
+  color: black;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding:
+    clamp(.75rem, 2vw, 1rem)
+    clamp(1.5rem, 6vw, 10rem);
+
+  box-sizing: border-box;
+
+  width: 100%;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  background-color: white;
+
+  box-shadow: 0 1px 5px rgba(26, 26, 26, 0.2);
+
+  z-index: 1000;
+}
+
+.head{
+  font-size: clamp(1.5rem, calc(1rem + 3vw), 3rem);
+  letter-spacing: normal;
+}
+
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  font-size: 2rem;
+}
+
+.navbar ul li {
+  cursor: pointer;
+  transition: color 0.5s ease, transform 0.3s ease;
+}
+
+.navbar ul li:hover {
+  transform: scale(1.2);
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: inherit;
+}

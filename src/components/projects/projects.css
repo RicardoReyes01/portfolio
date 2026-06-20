@@ -1,0 +1,144 @@
+.projects{
+  position: relative;
+  background-color: #000000;
+  overflow: hidden;
+  
+}
+
+h2{
+    text-align: center;
+    font-size: clamp(1.8rem, calc(1rem + 3vw), 3rem);
+    letter-spacing: .2em;
+    line-height: 1.75;
+}
+
+.projects-header {
+  margin-top: 7rem;
+  font-size: 2rem;
+  color: #FFFFFF;
+  font-weight: bold;
+  text-align: center;
+}
+
+.projects-list{
+  margin: 4rem 10rem 12rem 10rem;
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.custom-shape-divider-top-1769909439 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-top-1769909439 svg {
+    position: relative;
+    display: block;
+    width: calc(135% + 1.3px);
+    height: 106px;
+}
+
+.custom-shape-divider-top-1769909439 .shape-fill {
+    fill: #FFFFFF;
+}
+
+.card {
+  width: clamp(300px, 30vw, 325px);
+
+  border-radius: clamp(8px, 4vw, 12px);
+
+  overflow: hidden;
+  background: #fff;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  
+}
+
+.card-media,
+.card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-title {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.card-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.card-media {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    background: red;
+}
+
+video {
+    display: block;
+    background: blue;
+}
+
+.card-btn {
+  padding: 8px 14px;
+  border: none;
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media (max-width: 1440px){
+    
+}
+
+@media (max-width: 1024px){
+   
+}
+
+@media (max-width: 768px){
+    
+}
+
+.custom-shape-divider-bottom-1769999311 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1769999311 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 150px;
+}
+
+.custom-shape-divider-bottom-1769999311 .shape-fill {
+    fill: #FFFFFF;
+}

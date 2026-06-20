@@ -1,0 +1,70 @@
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 12rem;
+}
+
+.contact-header {
+  text-align: center;
+  font-weight: bold;
+  font-size: 2rem;
+  border: 2px solid black;
+  box-shadow: 15px 20px 0px rgb(0, 0, 0);
+  border-radius: 18px;
+  padding: 25px;
+}
+
+
+.contact-form-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 35px;
+  padding-right: 50px;
+  border: 2px solid black;
+  box-shadow: 15px 20px 0px rgb(0, 0, 0);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: 1.5px solid #ccc;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  height: 120px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #111;
+}
+
+button {
+  margin-top: 20px;
+  background: #111;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
