@@ -50,12 +50,10 @@ h2{
 
 .card {
   width: clamp(300px, 30vw, 325px);
-
   border-radius: clamp(8px, 4vw, 12px);
-
   overflow: hidden;
   background: #fff;
-
+  text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -85,7 +83,7 @@ h2{
 .card-text {
   font-size: 14px;
   color: #555;
-  margin-bottom: 16px;
+  margin-bottom: 2rem;
 }
 
 .card-media {
@@ -102,12 +100,14 @@ video {
 }
 
 .card-btn {
-  padding: 8px 14px;
+  padding: 6px 14px;
   border: none;
-  background: #111;
-  color: #fff;
-  border-radius: 6px;
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  color: #f5a623;
+  border-radius: 999px;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .custom-shape-divider-bottom-1769999311 {

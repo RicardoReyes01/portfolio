@@ -23,7 +23,7 @@ export default function Projects() {
                             React Native event management app for TAMUK students and affiliates to discover and track campus events. 
                             Placed 1st in Computer Science and 3rd overall at the Senior Design Conference (50 teams, 200+ students).               
                         </p>
-                        <Link to="/projects/boarcast">Learn More</Link>
+                        <Link to="/projects/boarcast" className='card-btn'>Learn More</Link>
                     </div>
                 </div>
                 <div className="card">
@@ -33,7 +33,7 @@ export default function Projects() {
                         <p className="card-text">
                         This is a simple card description. You can put anything here.
                         </p>
-                        <Link to="/projects/network-traffic">Learn More</Link>
+                        <Link to="/projects/network-traffic" className='card-btn'>Learn More</Link>
                     </div>
                 </div>
                 <div className="card">
@@ -43,7 +43,7 @@ export default function Projects() {
                         <p className="card-text">
                         This is a simple card description. You can put anything here.
                         </p>
-                        <Link to="/projects/boarcast">Learn More</Link>
+                        <Link to="/projects/boarcast" className='card-btn'>Learn More</Link>
                     </div>
                 </div>
                 <div className="card">
