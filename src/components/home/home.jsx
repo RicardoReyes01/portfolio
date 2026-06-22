@@ -34,7 +34,7 @@ export default function Home() {
 
     return (
         <div className="home" id="home">
-            <div class="selfie-container">
+            <div className="selfie-container">
                 <img src="/assets/IMG_0330.JPG" class="slide"/>
                 <img src="/assets/IMG_2451.jpg" class="slide"/>
                 <img src="/assets/IMG_5376.jpg" class="slide"/>
