@@ -14,11 +14,11 @@ export default function Projects() {
             </div>
             <div className="projects-list">
                 <div className="card">
-                    <img src="/assets/portfolioPic.png" alt="Card image" />
+                    <img src="/assets/boarcast-thumbnail.jpg" alt="Card image" />
                     <div className="card-content">
                         <h3 className="card-title">BoarCast — Senior Design Project</h3>
                         <p className="card-text">
-                            Event management app for TAMUK students and affiliates to discover and track campus events. 
+                            React Native event management app for TAMUK students and affiliates to discover and track campus events. 
                             Placed 1st in Computer Science and 3rd overall at the Senior Design Conference (50 teams, 200+ students).               
                         </p>
                         <button className="card-btn">Learn More</button>
@@ -55,16 +55,6 @@ export default function Projects() {
                     </div>
                 </div>
                 <div className="card">
-                    <img src="/assets/portfolioPic.png" alt="Card image" />
-                    <div className="card-content">
-                        <h3 className="card-title">AI/ML Project</h3>
-                        <p className="card-text">
-                        This is a simple card description. You can put anything here.
-                        </p>
-                        <button className="card-btn">Learn More</button>
-                    </div>
-                </div>
-                <div className="card">
                     <img src="/assets/simonSays.png" alt="Card image" />
                     <div className="card-content">
                         <h3 className="card-title">Simon Says</h3>
@@ -78,16 +68,6 @@ export default function Projects() {
                     <img src="/assets/VansZa.png" alt="Card image" />
                     <div className="card-content">
                         <h3 className="card-title">Van's Pizza Webpage</h3>
-                        <p className="card-text">
-                        This is a simple card description. You can put anything here.
-                        </p>
-                        <button className="card-btn">Learn More</button>
-                    </div>
-                </div>
-                <div className="card">
-                    <img src="/assets/MuchiezPic.png" alt="Card image" />
-                    <div className="card-content">
-                        <h3 className="card-title">Munchiez Webpage</h3>
                         <p className="card-text">
                         This is a simple card description. You can put anything here.
                         </p>

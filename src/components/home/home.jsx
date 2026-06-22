@@ -38,6 +38,7 @@ export default function Home() {
                 <img src="/assets/IMG_0330.JPG" class="slide"/>
                 <img src="/assets/IMG_2451.jpg" class="slide"/>
                 <img src="/assets/IMG_5376.jpg" class="slide"/>
+                <img src="/assets/IMG_2245.jpg" class="slide"/>
                 <img src="/assets/IMG_0463.JPG" class="slide"/>
                 <img src="/assets/IMG_2209.JPG" class="slide"/>
             </div>            

@@ -16,7 +16,6 @@
   padding: 25px;
 }
 
-
 .contact-form-card {
   background: #fff;
   border-radius: 18px;
@@ -40,6 +39,7 @@ label {
 input,
 select,
 textarea {
+  box-sizing: border-box;
   width: 100%;
   padding: 12px;
   margin-top: 6px;
@@ -67,4 +67,41 @@ button {
   border-radius: 10px;
   border: none;
   cursor: pointer;
+}
+
+@media (max-width: 1440px){
+    .contact{
+        flex-direction: column;
+        gap: 3.5rem;
+    }
+}
+@media (max-width: 1024px){
+    .contact{
+        flex-direction: column;
+        gap: 3rem;
+    }
+    .contact-form-card{
+        padding-right: 35px;
+    }
+    .contact-header{
+      margin-top: 4rem;
+    }
+}
+@media (max-width: 768px){
+    .contact{
+        flex-direction: column;
+        gap: 2.5rem;
+        min-height: auto;
+        padding: 2rem 1rem;
+    }
+    .form-row{
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .contact-form-card{
+        padding: 25px;
+    }
+    .contact-header{
+      margin-top: 2.5rem;
+    }
 }

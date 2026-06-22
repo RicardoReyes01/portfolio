@@ -37,8 +37,8 @@ body {
 .navbar ul {
   list-style: none;
   display: flex;
-  gap: 2rem;
-  font-size: 2rem;
+  gap: clamp(0.75rem, 2.5vw, 2rem);
+  font-size: clamp(0.85rem, calc(0.5rem + 1.2vw), 2rem);
 }
 
 .navbar ul li {
@@ -54,3 +54,4 @@ body {
   text-decoration: none;
   color: inherit;
 }
+  
